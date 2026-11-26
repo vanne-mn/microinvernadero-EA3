@@ -1,4 +1,10 @@
-
 paho-mqtt>=2.0,<3.0
 python-telegram-bot>=21.0,<23.0
 python-dotenv>=1.0,<2.0
+pymongo>=4.9,<5.0
+
+streamlit>=1.40,<2.0
+pandas>=2.2,<4.0
+plotly>=5.24,<8.0
+
+google-genai>=2.0,<4.0
